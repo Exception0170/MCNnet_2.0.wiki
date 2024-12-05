@@ -1,6 +1,6 @@
 # MCNnet's IPv2
 IPv2 is responsible for setting and checking IPs. They are used in order to shorten network card UUIDs.\
-`ipv2.lua` [library]()
+`ipv2.lua` [library](https://github.com/Kirill0170/MCNnet_2.0/wiki/Library:-ipv2.lua)
 ## IPv2
 Consists of two parts: `<Node>:<Client>`\
 `<Node>` is first 4 letters of node's network card UUID.\
