@@ -8,7 +8,7 @@ From latest [Release](https://github.com/Kirill0170/MCNnet_2.0/releases) folder,
 Just copy them to your OC computer HDD, and run `node` command in OpenOS.
 ### What `node.lua` does?
 1. Checks libraries
-2. Sets Up Node [IP](https://github.com/Kirill0170/MCNnet_2.0/wiki)
+2. Sets Up Node [IP](https://github.com/Kirill0170/MCNnet_2.0/wiki/IPv2)
 3. Scans the network for other nodes with the same network name & connects
 4. Starts the worker threads.
 Worker threads are packet processors, to allow processing multiple packets at the same time.
