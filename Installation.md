@@ -4,28 +4,28 @@ In releases, there are two zips - one with all client files, the other - with al
 ## Global
 these two libraries are required on <ins>both</ins> client/server & node. 
 ```
-/lib/session.lua
-/lib/ipv2.lua
+/usr/lib/session.lua
+/usr/lib/ipv2.lua
 ```
 ***
 ## Client
 Required libraries:
 ```
-/lib/cmnp.lua
+/usr/lib/cmnp.lua
 ```
 Required Connection Manager:
 ```
-/bin/cm.lua
+/usr/bin/cm.lua
 ```
 ### SSAP Client:
 ```
-/lib/ssap.lua
-/bin/ssapClient.lua
+/usr/lib/ssap.lua
+/usr/bin/ssapClient.lua
 ```
 
 ***
 ## Node:
 ```
-/lib/mnp.lua
-/bin/node.lua
+/usr/lib/mnp.lua
+/usr/bin/node.lua
 ```
