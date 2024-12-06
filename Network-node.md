@@ -13,7 +13,7 @@ Just copy them to your OC computer HDD, and run `node` command in OpenOS.
 4. Starts the worker threads.
 Worker threads are packet processors, to allow processing multiple packets at the same time.
 ### Node config
-In `/lib/nodeconfig.lua`, configurations is stored. (See [this](https://github.com/Kirill0170/MCNnet_2.0/blob/main/Node/lib/nodeconfig.lua))
+In `/usr/lib/nodeconfig.lua`, configurations is stored. (See [this](https://github.com/Kirill0170/MCNnet_2.0/blob/main/Node/lib/nodeconfig.lua))
 If no such file is found, node will use default values.
 ### Miscellaneous
 * To check node's status and connected IP's, press space.
