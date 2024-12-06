@@ -4,6 +4,8 @@ See: [Client/bin/cm.lua](https://github.com/Kirill0170/MCNnet_2.0/blob/main/Clie
 Write `cm` in OpenOS terminal for information.\
 Usage: `cm <subcommand> <options>`
 ## Subcommands
+### `ver`
+* shows version info, duh
 ### `netsearch`
 * Search for networks.
 * Saves searched networks
