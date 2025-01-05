@@ -37,6 +37,8 @@ Defines used colormap in document(see below for more info about formatting)
 Defines default background color via formatting character, according to colormap (see below)
 ### `#foreground:<char>`
 Same as with `#background`, but for text color.
+### `#main`
+After that header, main file is starting(required)
 # Formatting
 Formatting is done with special characters defined at `#format` header, by adding a color-resembling char to special symbol(from colormap), like this: `%e`, `%9`. Note that space after the special character chain is ignored, so writing `text%e text` will leave only `texttext` in result(though, second text will be colored). You should write like this: `text %e text` or `text %etext`, which leaves the space.
 ## Colormaps
